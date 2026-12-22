@@ -79,6 +79,7 @@ Maintained by [ATC Research](https://github.com/audio-technology-club).
 
 - [JiWER](https://github.com/jitsi/jiwer) - Word and character error metrics with configurable transcript normalization.
 - [Evaluate](https://github.com/huggingface/evaluate) - Evaluation library for loading metrics and running model evaluations, including speech tasks.
+- [speech-to-text-benchmark](https://github.com/modulate-ai/speech-to-text-benchmark) - Reproducible benchmark that scores nine speech-to-text models from seven engines on the same audio, with WER, latency and cost per audio hour. Small samples, so read the numbers as indicative.
 
 ## Related ATC lists
 
