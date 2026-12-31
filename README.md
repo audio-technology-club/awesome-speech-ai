@@ -66,6 +66,7 @@ Maintained by [ATC Research](https://github.com/audio-technology-club).
 - [Delayed Streams Modeling](https://github.com/kyutai-labs/delayed-streams-modeling) - Streaming speech-to-text and text-to-speech models with inference implementations.
 - [Pipecat](https://github.com/pipecat-ai/pipecat) - Python framework for building real-time voice pipelines with speech and language model services.
 - [LiveKit Agents](https://github.com/livekit/agents) - Voice-agent framework for connecting speech pipelines to real-time audio sessions.
+- [Velma synthetic voice call screening](https://github.com/modulate-ai/velma-synthetic-voice-call-screening) - Python reference app that checks Twilio Media Streams calls for AI-generated and cloned voices using Modulate's Velma API.
 
 ## Training toolkits and recipes
 
